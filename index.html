@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+
+  <title>888 | Premium Landing Page Preview</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+      color: white;
+      background:
+        linear-gradient(
+          rgba(0, 0, 0, 0.35),
+          rgba(0, 0, 0, 0.80)
+        ),
+        url("casino-chips.jpg") center/cover no-repeat,
+        #100c0a;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 465px;
+      padding: 25px;
+      background: rgba(16, 12, 10, 0.96);
+      border: 1px solid #caa552;
+      border-radius: 24px;
+      text-align: center;
+      box-shadow: 0 20px 60px #000;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      color: #f5d78c;
+      margin-bottom: 18px;
+    }
+
+    .age {
+      border: 1px solid #d6b76c;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-weight: bold;
+    }
+
+    .banner {
+      min-height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 15px;
+      background:
+        linear-gradient(
+          rgba(0, 0, 0, 0.25),
+          rgba(0, 0, 0, 0.35)
+        ),
+        url("casino-chips.jpg") right center/cover,
+        #251c10;
+      border: 1px solid #a88a49;
+    }
+
+    .logo {
+      font-size: 85px;
+      color: #ffdb76;
+      font-weight: 900;
+      text-shadow: 0 5px 20px #000;
+    }
+
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      font-weight: 900;
+      margin: 22px 0 12px;
+    }
+
+    .gold {
+      color: #ffd777;
+    }
+
+    .description {
+      color: #dedbd2;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 19px 10px;
+      margin-top: 14px;
+      border-radius: 10px;
+      border: none;
+      font-size: 17px;
+      text-align: center;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .id-button {
+      background: linear-gradient(
+        100deg, #b98126, #ffe7a0, #e3ad40
+      );
+      color: #171105;
+      box-shadow: 0 0 20px #ffd27038;
+    }
+
+    .whatsapp-button {
+      background: linear-gradient(
+        100deg, #146442, #159958
+      );
+      color: white;
+      box-shadow: 0 0 20px #1fb56535;
+    }
+
+    .btn:hover {
+      filter: brightness(1.12);
+    }
+
+    .footer {
+      border-top: 1px solid #73603a;
+      padding-top: 17px;
+      margin-top: 25px;
+      color: #c0b8a8;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    .footer a {
+      color: #f5d78c;
+    }
+
+    .preview {
+      margin-top: 10px;
+      color: #f2d58e;
+    }
+
+    dialog {
+      width: calc(100% - 35px);
+      max-width: 400px;
+      margin: auto;
+      padding: 25px;
+      background: #201914;
+      color: white;
+      border: 1px solid #caa552;
+      border-radius: 15px;
+    }
+
+    dialog::backdrop {
+      background: rgba(0, 0, 0, 0.8);
+    }
+
+    dialog p {
+      margin-top: 12px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 18px;
+      }
+
+      .logo {
+        font-size: 75px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <main class="container">
+
+    <div class="top">
+      <span>Independent Preview</span>
+      <span class="age">18+</span>
+    </div>
+
+    <div class="banner">
+      <div class="logo">888</div>
+    </div>
+
+    <h1>
+      GAMBLING • BETTING
+      <br>
+      <span class="gold">CASINO • GAMING</span>
+    </h1>
+
+    <p class="description">
+      Real-money gambling and sports betting
+      account information.
+    </p>
+
+    <button class="btn id-button"
+            onclick="showPreview('account')">
+      GET CREATE NEW ID NOW
+    </button>
+
+    <button class="btn whatsapp-button"
+            onclick="showPreview('whatsapp')">
+      CHAT ON WHATSAPP
+    </button>
+
+    <div class="footer">
+      18+ Only | Gamble Responsibly<br>
+      Gambling involves financial risk.<br>
+      Only participate where legally permitted.
+
+      <p>
+        <a href="https://www.gamblingcommission.gov.uk/public-register/business/detail/39028/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Verify Operator Licence
+        </a>
+      </p>
+
+      <p class="preview">
+        Independent preview — not affiliated with 888.
+        Customer redirects inactive.
+      </p>
+    </div>
+
+  </main>
+
+  <dialog id="previewDialog">
+    <h2 id="dialogTitle"></h2>
+    <p id="dialogMessage"></p>
+
+    <button class="btn id-button"
+            onclick="document.getElementById('previewDialog').close()">
+      BACK
+    </button>
+  </dialog>
+
+  <script>
+    function showPreview(type) {
+      const title = document.getElementById("dialogTitle");
+      const message = document.getElementById("dialogMessage");
+
+      if (type === "account") {
+        title.textContent = "Account Registration Preview";
+        message.textContent =
+          "An authorized 888 affiliate registration destination is required.";
+      } else {
+        title.textContent = "WhatsApp Preview";
+        message.textContent =
+          "An authorized 888 contact is required before enabling enquiries.";
+      }
+
+      document.getElementById("previewDialog").showModal();
+    }
+  </script>
+
+</body>
+</html>
